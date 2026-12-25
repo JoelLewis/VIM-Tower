@@ -2,15 +2,6 @@
 
 Browser-based tower defense game that teaches VIM keybindings through gameplay. ASCII/CP437 aesthetic, keyboard-only controls.
 
-## Tech Stack
-
-- **Framework:** SvelteKit (static adapter, thin shell only — game is all-canvas)
-- **Language:** TypeScript (strict mode)
-- **Rendering:** HTML5 Canvas with CP437 bitmap font tileset (16x16 glyphs)
-- **Testing:** Vitest
-- **Package Manager:** pnpm
-- **Deployment:** Cloudflare Workers static assets (`wrangler.jsonc`)
-
 ## Architecture
 
 All game rendering happens on a single `<canvas>`. SvelteKit provides routing and keyboard event capture only.
@@ -41,18 +32,8 @@ All game rendering happens on a single `<canvas>`. SvelteKit provides routing an
 - `pnpm lint` — Run ESLint
 - `pnpm format` — Run Prettier
 - `pnpm check` — Svelte type checking
+- `pnpm test:e2e` — Playwright (all browsers); `pnpm test:e2e:smoke` — chromium smoke only. Husky runs smoke on pre-commit and pre-push (pre-push skips when `CI` is set). More E2E/trace-debugging notes in `AGENTS.md`.
 - Deploy: Cloudflare Workers Builds (build `pnpm build`, deploy `npx wrangler deploy`). Manual: `pnpm build && npx wrangler deploy`
-
-## Stage Balance (MVP Playtested)
-
-All 4 stages completable with 10/10 lives. Balance is slightly easy — appropriate for an educational MVP.
-
-| Stage | Grid | Waves | Towers | Par Keys | Notes |
-|-------|------|-------|--------|----------|-------|
-| 1 | 10x7 | 3 | Arrow | 30 | Straight path, tutorial |
-| 2 | 14x10 | 4 | Arrow, Cannon | 50 | L-shaped path |
-| 3 | 18x10 | 5 | Arrow, Cannon, Frost | 70 | Serpentine path |
-| 4 | 20x14 | 6 | All 4 | 100 | Vertical zigzag, tanks |
 
 ## Gotchas
 
