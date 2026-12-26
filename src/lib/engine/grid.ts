@@ -5,8 +5,8 @@
  * Towers are stored in a Map keyed by "x,y" for O(1) lookup.
  */
 
-import type { CellType, Tower, TowerType } from '$lib/types/game.js';
-import { CELL_TYPES } from '$lib/types/game.js';
+import type { CellType, Tower, TowerType } from '#lib/types/game.js';
+import { CELL_TYPES } from '#lib/types/game.js';
 
 export type Grid = {
 	readonly width: number;

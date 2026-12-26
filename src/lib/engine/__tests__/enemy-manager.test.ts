@@ -8,7 +8,7 @@ import {
 	getAliveEnemies
 } from '../enemy-manager.js';
 import { expandWaypoints } from '../path-manager.js';
-import { ENEMY_TYPES } from '$lib/types/game.js';
+import { ENEMY_TYPES } from '#lib/types/game.js';
 
 const testPath = expandWaypoints([
 	{ x: 0, y: 0 },

@@ -1,4 +1,4 @@
-import type { EnemyType } from '$lib/types/game.js';
+import type { EnemyType } from '#lib/types/game.js';
 
 export type EnemyStats = {
 	readonly name: string;

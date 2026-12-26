@@ -5,11 +5,11 @@
  * unlocked VIM commands, starting resources, and par keystroke targets.
  */
 
-import type { StageConfig } from '$lib/engine/game.js';
-import type { CellType, TowerType } from '$lib/types/game.js';
-import { CELL_TYPES } from '$lib/types/game.js';
-import type { Point } from '$lib/engine/path-manager.js';
-import type { WaveDefinition } from '$lib/engine/wave-manager.js';
+import type { StageConfig } from '#lib/engine/game.js';
+import type { CellType, TowerType } from '#lib/types/game.js';
+import { CELL_TYPES } from '#lib/types/game.js';
+import type { Point } from '#lib/engine/path-manager.js';
+import type { WaveDefinition } from '#lib/engine/wave-manager.js';
 
 export type StageDefinition = StageConfig & {
 	readonly id: number;

@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { ALL_STAGES, getStage } from '../stage-data.js';
-import { expandWaypoints } from '$lib/engine/path-manager.js';
-import { CELL_TYPES } from '$lib/types/game.js';
+import { expandWaypoints } from '#lib/engine/path-manager.js';
+import { CELL_TYPES } from '#lib/types/game.js';
 
 describe('Stage Data', () => {
 	it('has 4 stages', () => {

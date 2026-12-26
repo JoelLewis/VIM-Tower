@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { StageConfig } from '$lib/engine/game.js';
-	import { createGame, handleKeyPress, updateGame } from '$lib/engine/game.js';
-	import { createScreenLayout, getScreenPixelSize } from '$lib/renderer/screen-layout.js';
-	import { createCanvasManager } from '$lib/renderer/canvas-manager.js';
-	import { loadTileset } from '$lib/renderer/tileset.js';
-	import { renderGame } from '$lib/renderer/game-renderer.js';
-	import { renderBuffer } from '$lib/renderer/grid-renderer.js';
-	import { GAME_PHASES, GAME_MODES } from '$lib/types/game.js';
-	import type { GamePhase, GameMode } from '$lib/types/game.js';
-	import { loadProgress, saveProgress, completeStage } from '$lib/stages/progression.js';
+	import type { StageConfig } from '#lib/engine/game.js';
+	import { createGame, handleKeyPress, updateGame } from '#lib/engine/game.js';
+	import { createScreenLayout, getScreenPixelSize } from '#lib/renderer/screen-layout.js';
+	import { createCanvasManager } from '#lib/renderer/canvas-manager.js';
+	import { loadTileset } from '#lib/renderer/tileset.js';
+	import { renderGame } from '#lib/renderer/game-renderer.js';
+	import { renderBuffer } from '#lib/renderer/grid-renderer.js';
+	import { GAME_PHASES, GAME_MODES } from '#lib/types/game.js';
+	import type { GamePhase, GameMode } from '#lib/types/game.js';
+	import { loadProgress, saveProgress, completeStage } from '#lib/stages/progression.js';
 
 	export let stageConfig: StageConfig;
 	export let stageId: number = 1;

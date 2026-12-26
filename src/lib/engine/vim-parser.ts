@@ -9,8 +9,8 @@
  * command buffer (for : command mode).
  */
 
-import type { Command, GameMode, TowerType } from '$lib/types/game.js';
-import { GAME_MODES, TOWER_TYPES } from '$lib/types/game.js';
+import type { Command, GameMode, TowerType } from '#lib/types/game.js';
+import { GAME_MODES, TOWER_TYPES } from '#lib/types/game.js';
 
 export type VimParser = {
 	mode: GameMode;

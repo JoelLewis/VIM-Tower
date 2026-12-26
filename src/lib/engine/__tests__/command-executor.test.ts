@@ -2,8 +2,8 @@ import { describe, it, expect, beforeEach } from 'vitest';
 import { executeCommand } from '../command-executor.js';
 import { createGrid, getTower, placeTower } from '../grid.js';
 import type { Grid } from '../grid.js';
-import type { GameState, CellType } from '$lib/types/game.js';
-import { CELL_TYPES, GAME_MODES, GAME_PHASES, TOWER_TYPES } from '$lib/types/game.js';
+import type { GameState, CellType } from '#lib/types/game.js';
+import { CELL_TYPES, GAME_MODES, GAME_PHASES, TOWER_TYPES } from '#lib/types/game.js';
 
 function makeTestLayout(): CellType[][] {
 	const grid: CellType[][] = [];

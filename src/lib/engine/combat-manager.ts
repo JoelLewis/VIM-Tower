@@ -8,7 +8,7 @@
  * 4. Track kills and gold earned
  */
 
-import type { Enemy, Tower, TowerType } from '$lib/types/game.js';
+import type { Enemy, Tower, TowerType } from '#lib/types/game.js';
 import type { Grid } from './grid.js';
 import type { EnemyManager } from './enemy-manager.js';
 import { getEnemiesInRange, damageEnemy } from './enemy-manager.js';

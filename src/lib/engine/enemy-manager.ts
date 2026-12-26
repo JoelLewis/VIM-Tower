@@ -6,7 +6,7 @@
  * is the fractional progress toward the next cell (0.0 to 1.0).
  */
 
-import type { Enemy, EnemyType } from '$lib/types/game.js';
+import type { Enemy, EnemyType } from '#lib/types/game.js';
 import type { Point } from './path-manager.js';
 import { getPositionOnPath } from './path-manager.js';
 import { getEnemyStats } from './enemy-stats.js';

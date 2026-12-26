@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { createGame, handleKeyPress, updateGame, isGameOver, getPhase } from '../game.js';
 import type { StageConfig } from '../game.js';
-import { CELL_TYPES, GAME_PHASES, GAME_MODES } from '$lib/types/game.js';
-import type { CellType } from '$lib/types/game.js';
+import { CELL_TYPES, GAME_PHASES, GAME_MODES } from '#lib/types/game.js';
+import type { CellType } from '#lib/types/game.js';
 import { getAliveEnemies } from '../enemy-manager.js';
 
 /**

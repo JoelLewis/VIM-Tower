@@ -5,6 +5,16 @@ updates:
     schedule:
       interval: weekly
     groups:
+      # These packages peer-depend on each other and must move together,
+      # including across majors (kit 3 needs vite 8, vite-plugin-svelte 7, TS 6).
+      sveltekit:
+        patterns:
+          - '@sveltejs/kit'
+          - '@sveltejs/adapter-*'
+          - '@sveltejs/vite-plugin-svelte'
+          - 'vite'
+          - 'svelte'
+          - 'typescript'
       minor-and-patch:
         update-types: [minor, patch]
   - package-ecosystem: github-actions

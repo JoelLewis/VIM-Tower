@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { createGrid, placeTower, removeTower, getTower, getCellType, getNextTower, getPrevTower, getTowersInRect } from '../grid.js';
-import { CELL_TYPES, TOWER_TYPES } from '$lib/types/game.js';
-import type { CellType } from '$lib/types/game.js';
+import { CELL_TYPES, TOWER_TYPES } from '#lib/types/game.js';
+import type { CellType } from '#lib/types/game.js';
 
 /**
  * Test grid layout (5x4):

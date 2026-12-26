@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { loadTileset } from '$lib/renderer/tileset.js';
-	import type { Tileset } from '$lib/renderer/tileset.js';
-	import { createCanvasManager } from '$lib/renderer/canvas-manager.js';
+	import { loadTileset } from '#lib/renderer/tileset.js';
+	import type { Tileset } from '#lib/renderer/tileset.js';
+	import { createCanvasManager } from '#lib/renderer/canvas-manager.js';
 	import {
 		createCellBuffer,
 		writeText,
 		fillRect,
 		renderBuffer,
 		drawBox
-	} from '$lib/renderer/grid-renderer.js';
-	import type { CellBuffer } from '$lib/renderer/grid-renderer.js';
-	import { colors, palette } from '$lib/renderer/colors.js';
-	import { ALL_STAGES } from '$lib/stages/stage-data.js';
-	import { loadProgress } from '$lib/stages/progression.js';
-	import type { ProgressData } from '$lib/stages/progression.js';
-	import { FEEDBACK_URL } from '$lib/feedback.js';
+	} from '#lib/renderer/grid-renderer.js';
+	import type { CellBuffer } from '#lib/renderer/grid-renderer.js';
+	import { colors, palette } from '#lib/renderer/colors.js';
+	import { ALL_STAGES } from '#lib/stages/stage-data.js';
+	import { loadProgress } from '#lib/stages/progression.js';
+	import type { ProgressData } from '#lib/stages/progression.js';
+	import { FEEDBACK_URL } from '#lib/feedback.js';
 
 	let canvas: HTMLCanvasElement;
 

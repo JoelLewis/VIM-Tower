@@ -5,7 +5,7 @@
  * Groups spawn sequentially — all enemies from group 1 first, then group 2, etc.
  */
 
-import type { EnemyType } from '$lib/types/game.js';
+import type { EnemyType } from '#lib/types/game.js';
 import type { EnemyManager } from './enemy-manager.js';
 import { spawnEnemy, getAliveEnemies } from './enemy-manager.js';
 
