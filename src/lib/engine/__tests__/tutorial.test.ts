@@ -5,8 +5,8 @@ import {
 	getTutorialHighlight,
 	isTutorialComplete
 } from '../tutorial.js';
-import type { TutorialStep } from '$lib/stages/stage-data.js';
-import type { Command } from '$lib/types/game.js';
+import type { TutorialStep } from '#lib/stages/stage-data.js';
+import type { Command } from '#lib/types/game.js';
 
 const testSteps: TutorialStep[] = [
 	{ message: 'Step 1: Move the cursor', requiredAction: 'move_cursor', highlightCell: null },

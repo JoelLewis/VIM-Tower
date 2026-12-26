@@ -5,8 +5,8 @@
  * The Game object holds all mutable subsystem state as a single source of truth.
  */
 
-import type { GameState, GamePhase, CellType, TowerType, CombatEffect } from '$lib/types/game.js';
-import { GAME_MODES, GAME_PHASES } from '$lib/types/game.js';
+import type { GameState, GamePhase, CellType, TowerType, CombatEffect } from '#lib/types/game.js';
+import { GAME_MODES, GAME_PHASES } from '#lib/types/game.js';
 import type { Grid } from './grid.js';
 import { createGrid } from './grid.js';
 import type { EnemyManager } from './enemy-manager.js';
@@ -22,7 +22,7 @@ import { expandWaypoints } from './path-manager.js';
 import { getEnemyStats } from './enemy-stats.js';
 import type { TutorialManager } from './tutorial.js';
 import { createTutorial, checkTutorialProgress } from './tutorial.js';
-import type { TutorialStep } from '$lib/stages/stage-data.js';
+import type { TutorialStep } from '#lib/stages/stage-data.js';
 
 export type StageConfig = {
 	readonly name: string;

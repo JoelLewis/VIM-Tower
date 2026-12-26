@@ -6,8 +6,8 @@
  * Steps advance when the required action is performed or any key is pressed.
  */
 
-import type { TutorialStep } from '$lib/stages/stage-data.js';
-import type { Command } from '$lib/types/game.js';
+import type { TutorialStep } from '#lib/stages/stage-data.js';
+import type { Command } from '#lib/types/game.js';
 
 export type TutorialManager = {
 	readonly steps: TutorialStep[];

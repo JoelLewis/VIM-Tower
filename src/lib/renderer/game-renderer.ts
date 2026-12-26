@@ -5,20 +5,20 @@
  * This is the bridge between the engine and the canvas.
  */
 
-import type { Game } from '$lib/engine/game.js';
-import { getPendingInput, isLeakFlashing } from '$lib/engine/game.js';
-import { getTower } from '$lib/engine/grid.js';
-import { calculateRating } from '$lib/stages/progression.js';
+import type { Game } from '#lib/engine/game.js';
+import { getPendingInput, isLeakFlashing } from '#lib/engine/game.js';
+import { getTower } from '#lib/engine/grid.js';
+import { calculateRating } from '#lib/stages/progression.js';
 import type { ScreenLayout } from './screen-layout.js';
 import type { CellBuffer } from './grid-renderer.js';
 import { createCellBuffer, setCell, writeText, fillRect, drawChrome, drawBox } from './grid-renderer.js';
 import { colors, palette } from './colors.js';
-import { getPositionOnPath } from '$lib/engine/path-manager.js';
-import { getTutorialHighlight } from '$lib/engine/tutorial.js';
-import { getEnemyStats } from '$lib/engine/enemy-stats.js';
-import { getTowerStats } from '$lib/engine/tower-stats.js';
-import { GAME_MODES, GAME_PHASES } from '$lib/types/game.js';
-import type { CellType, TowerType, GameMode, Enemy } from '$lib/types/game.js';
+import { getPositionOnPath } from '#lib/engine/path-manager.js';
+import { getTutorialHighlight } from '#lib/engine/tutorial.js';
+import { getEnemyStats } from '#lib/engine/enemy-stats.js';
+import { getTowerStats } from '#lib/engine/tower-stats.js';
+import { GAME_MODES, GAME_PHASES } from '#lib/types/game.js';
+import type { CellType, TowerType, GameMode, Enemy } from '#lib/types/game.js';
 
 const TOWER_CHARS: Record<TowerType, number> = {
 	arrow: '>'.charCodeAt(0),

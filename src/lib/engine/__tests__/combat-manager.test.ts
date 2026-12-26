@@ -3,8 +3,8 @@ import { updateCombat } from '../combat-manager.js';
 import { createGrid, placeTower } from '../grid.js';
 import { createEnemyManager, spawnEnemy } from '../enemy-manager.js';
 import { expandWaypoints } from '../path-manager.js';
-import { CELL_TYPES, TOWER_TYPES, ENEMY_TYPES } from '$lib/types/game.js';
-import type { CellType } from '$lib/types/game.js';
+import { CELL_TYPES, TOWER_TYPES, ENEMY_TYPES } from '#lib/types/game.js';
+import type { CellType } from '#lib/types/game.js';
 
 /**
  * Test layout (8x5):

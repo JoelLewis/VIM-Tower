@@ -5,8 +5,8 @@
  * Returns a message string for the status bar (empty string if no message).
  */
 
-import type { Command, GameState } from '$lib/types/game.js';
-import { GAME_MODES, GAME_PHASES } from '$lib/types/game.js';
+import type { Command, GameState } from '#lib/types/game.js';
+import { GAME_MODES, GAME_PHASES } from '#lib/types/game.js';
 import type { Grid } from './grid.js';
 import { placeTower, removeTower, getTower, getNextTower, getPrevTower } from './grid.js';
 import { getTowerCost, getSellValue } from './tower-stats.js';

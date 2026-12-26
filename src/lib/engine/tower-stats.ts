@@ -1,4 +1,4 @@
-import type { TowerType } from '$lib/types/game.js';
+import type { TowerType } from '#lib/types/game.js';
 
 export type TowerStats = {
 	readonly name: string;
